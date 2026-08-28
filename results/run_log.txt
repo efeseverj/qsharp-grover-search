@@ -1,0 +1,10 @@
+QDK 1.31.0 | 3 qubits | target 101 | 1000 shots per k
+ k  hits/shots    observed     theory    error (pp)   95% Wilson CI
+ 0   122/1000    12.200%    12.500%     -0.300   [10.315%, 14.374%]
+ 1   769/1000    76.900%    78.125%     -1.225   [74.188%, 79.406%]
+ 2   948/1000    94.800%    94.531%     +0.269   [93.244%, 96.013%]
+ 3   304/1000    30.400%    33.008%     -2.608   [27.629%, 33.321%]
+ 4    14/1000     1.400%     1.221%     +0.179   [0.836%, 2.336%]
+Total simulator shots: 5000
+Circuit and histogram: k=2, target 101, 948/1000 hits (94.80%).
+Wrote CSVs, metadata, success_probability.png, outcome_histogram.png, grover_circuit.png and circuit.json.

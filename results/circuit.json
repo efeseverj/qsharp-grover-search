@@ -1,0 +1,1007 @@
+{
+  "qubits": [
+    {
+      "id": 0,
+      "numResults": 1
+    },
+    {
+      "id": 1,
+      "numResults": 1
+    },
+    {
+      "id": 2,
+      "numResults": 1
+    }
+  ],
+  "componentGrid": [
+    {
+      "components": [
+        {
+          "kind": "unitary",
+          "gate": "RunGroverForTarget",
+          "children": [
+            {
+              "components": [
+                {
+                  "kind": "unitary",
+                  "gate": "PrepareGroverForTarget",
+                  "children": [
+                    {
+                      "components": [
+                        {
+                          "kind": "unitary",
+                          "gate": "PrepareUniform",
+                          "children": [
+                            {
+                              "components": [
+                                {
+                                  "kind": "unitary",
+                                  "gate": "H",
+                                  "targets": [
+                                    {
+                                      "qubit": 0
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "unitary",
+                                  "gate": "H",
+                                  "targets": [
+                                    {
+                                      "qubit": 1
+                                    }
+                                  ]
+                                },
+                                {
+                                  "kind": "unitary",
+                                  "gate": "H",
+                                  "targets": [
+                                    {
+                                      "qubit": 2
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "targets": [
+                            {
+                              "qubit": 0
+                            },
+                            {
+                              "qubit": 1
+                            },
+                            {
+                              "qubit": 2
+                            }
+                          ],
+                          "metadata": {
+                            "scopeLocation": {
+                              "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                              "line": 5,
+                              "column": 4
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "components": [
+                        {
+                          "kind": "unitary",
+                          "gate": "loop: 1..iterations",
+                          "children": [
+                            {
+                              "components": [
+                                {
+                                  "kind": "unitary",
+                                  "gate": "(1)",
+                                  "children": [
+                                    {
+                                      "components": [
+                                        {
+                                          "kind": "unitary",
+                                          "gate": "MarkTarget",
+                                          "children": [
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "H",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ],
+                                                  "controls": [
+                                                    {
+                                                      "qubit": 0
+                                                    },
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "H",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "targets": [
+                                            {
+                                              "qubit": 0
+                                            },
+                                            {
+                                              "qubit": 1
+                                            },
+                                            {
+                                              "qubit": 2
+                                            }
+                                          ],
+                                          "metadata": {
+                                            "scopeLocation": {
+                                              "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                              "line": 12,
+                                              "column": 4
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "components": [
+                                        {
+                                          "kind": "unitary",
+                                          "gate": "Diffusion",
+                                          "children": [
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "PrepareUniform",
+                                                  "children": [
+                                                    {
+                                                      "components": [
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 2
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 1
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 0
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 0
+                                                    },
+                                                    {
+                                                      "qubit": 1
+                                                    },
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ],
+                                                  "isAdjoint": true,
+                                                  "metadata": {
+                                                    "scopeLocation": {
+                                                      "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                                      "line": 5,
+                                                      "column": 4
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 0
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "H",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ],
+                                                  "controls": [
+                                                    {
+                                                      "qubit": 0
+                                                    },
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "H",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 0
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "PrepareUniform",
+                                                  "children": [
+                                                    {
+                                                      "components": [
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 0
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 1
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 2
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 0
+                                                    },
+                                                    {
+                                                      "qubit": 1
+                                                    },
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ],
+                                                  "metadata": {
+                                                    "scopeLocation": {
+                                                      "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                                      "line": 5,
+                                                      "column": 4
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "targets": [
+                                            {
+                                              "qubit": 0
+                                            },
+                                            {
+                                              "qubit": 1
+                                            },
+                                            {
+                                              "qubit": 2
+                                            }
+                                          ],
+                                          "metadata": {
+                                            "scopeLocation": {
+                                              "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                              "line": 40,
+                                              "column": 4
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "targets": [
+                                    {
+                                      "qubit": 0
+                                    },
+                                    {
+                                      "qubit": 1
+                                    },
+                                    {
+                                      "qubit": 2
+                                    }
+                                  ],
+                                  "metadata": {
+                                    "scopeLocation": {
+                                      "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                      "line": 67,
+                                      "column": 31
+                                    }
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "components": [
+                                {
+                                  "kind": "unitary",
+                                  "gate": "(2)",
+                                  "children": [
+                                    {
+                                      "components": [
+                                        {
+                                          "kind": "unitary",
+                                          "gate": "MarkTarget",
+                                          "children": [
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "H",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ],
+                                                  "controls": [
+                                                    {
+                                                      "qubit": 0
+                                                    },
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "H",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "targets": [
+                                            {
+                                              "qubit": 0
+                                            },
+                                            {
+                                              "qubit": 1
+                                            },
+                                            {
+                                              "qubit": 2
+                                            }
+                                          ],
+                                          "metadata": {
+                                            "scopeLocation": {
+                                              "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                              "line": 12,
+                                              "column": 4
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "components": [
+                                        {
+                                          "kind": "unitary",
+                                          "gate": "Diffusion",
+                                          "children": [
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "PrepareUniform",
+                                                  "children": [
+                                                    {
+                                                      "components": [
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 2
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 1
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 0
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 0
+                                                    },
+                                                    {
+                                                      "qubit": 1
+                                                    },
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ],
+                                                  "isAdjoint": true,
+                                                  "metadata": {
+                                                    "scopeLocation": {
+                                                      "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                                      "line": 5,
+                                                      "column": 4
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 0
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "H",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ],
+                                                  "controls": [
+                                                    {
+                                                      "qubit": 0
+                                                    },
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "H",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 1
+                                                    }
+                                                  ]
+                                                },
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 0
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "X",
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "components": [
+                                                {
+                                                  "kind": "unitary",
+                                                  "gate": "PrepareUniform",
+                                                  "children": [
+                                                    {
+                                                      "components": [
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 0
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 1
+                                                            }
+                                                          ]
+                                                        },
+                                                        {
+                                                          "kind": "unitary",
+                                                          "gate": "H",
+                                                          "targets": [
+                                                            {
+                                                              "qubit": 2
+                                                            }
+                                                          ]
+                                                        }
+                                                      ]
+                                                    }
+                                                  ],
+                                                  "targets": [
+                                                    {
+                                                      "qubit": 0
+                                                    },
+                                                    {
+                                                      "qubit": 1
+                                                    },
+                                                    {
+                                                      "qubit": 2
+                                                    }
+                                                  ],
+                                                  "metadata": {
+                                                    "scopeLocation": {
+                                                      "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                                      "line": 5,
+                                                      "column": 4
+                                                    }
+                                                  }
+                                                }
+                                              ]
+                                            }
+                                          ],
+                                          "targets": [
+                                            {
+                                              "qubit": 0
+                                            },
+                                            {
+                                              "qubit": 1
+                                            },
+                                            {
+                                              "qubit": 2
+                                            }
+                                          ],
+                                          "metadata": {
+                                            "scopeLocation": {
+                                              "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                              "line": 40,
+                                              "column": 4
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  ],
+                                  "targets": [
+                                    {
+                                      "qubit": 0
+                                    },
+                                    {
+                                      "qubit": 1
+                                    },
+                                    {
+                                      "qubit": 2
+                                    }
+                                  ],
+                                  "metadata": {
+                                    "scopeLocation": {
+                                      "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                                      "line": 67,
+                                      "column": 31
+                                    }
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "targets": [
+                            {
+                              "qubit": 0
+                            },
+                            {
+                              "qubit": 1
+                            },
+                            {
+                              "qubit": 2
+                            }
+                          ],
+                          "metadata": {
+                            "scopeLocation": {
+                              "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                              "line": 67,
+                              "column": 8
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ],
+                  "targets": [
+                    {
+                      "qubit": 0
+                    },
+                    {
+                      "qubit": 1
+                    },
+                    {
+                      "qubit": 2
+                    }
+                  ],
+                  "metadata": {
+                    "scopeLocation": {
+                      "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+                      "line": 55,
+                      "column": 4
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "kind": "measurement",
+                  "gate": "M",
+                  "qubits": [
+                    {
+                      "qubit": 0
+                    }
+                  ],
+                  "results": [
+                    {
+                      "qubit": 0,
+                      "result": 0
+                    }
+                  ]
+                },
+                {
+                  "kind": "measurement",
+                  "gate": "M",
+                  "qubits": [
+                    {
+                      "qubit": 1
+                    }
+                  ],
+                  "results": [
+                    {
+                      "qubit": 1,
+                      "result": 0
+                    }
+                  ]
+                },
+                {
+                  "kind": "measurement",
+                  "gate": "M",
+                  "qubits": [
+                    {
+                      "qubit": 2
+                    }
+                  ],
+                  "results": [
+                    {
+                      "qubit": 2,
+                      "result": 0
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "kind": "ket",
+                  "gate": "0",
+                  "targets": [
+                    {
+                      "qubit": 0
+                    }
+                  ]
+                },
+                {
+                  "kind": "ket",
+                  "gate": "0",
+                  "targets": [
+                    {
+                      "qubit": 1
+                    }
+                  ]
+                },
+                {
+                  "kind": "ket",
+                  "gate": "0",
+                  "targets": [
+                    {
+                      "qubit": 2
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "targets": [
+            {
+              "qubit": 0
+            },
+            {
+              "qubit": 0,
+              "result": 0
+            },
+            {
+              "qubit": 1
+            },
+            {
+              "qubit": 1,
+              "result": 0
+            },
+            {
+              "qubit": 2
+            },
+            {
+              "qubit": 2,
+              "result": 0
+            }
+          ],
+          "metadata": {
+            "scopeLocation": {
+              "file": "C:\\Users\\RYZEN\\Documents\\ChatGPT\\Microsoft\\src\\GroverSearch.qs",
+              "line": 79,
+              "column": 4
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

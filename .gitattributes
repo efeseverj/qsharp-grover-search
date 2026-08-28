@@ -1,0 +1,7 @@
+# Keep source files consistent across operating systems.
+* text=auto eol=lf
+
+# Preserve the exact recorded experiment and lock-file bytes for verification.
+results/** -text
+requirements-lock.txt -text
+*.png binary

@@ -1,0 +1,43 @@
+{
+  "started_at_utc": "2026-08-28T13:55:02.504457+00:00",
+  "completed_at_utc": "2026-08-28T13:55:03.507122+00:00",
+  "python": "3.12.13 (main, Aug  7 2026, 02:26:41) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "qdk": "1.31.0",
+    "matplotlib": "3.11.1",
+    "numpy": "2.5.2",
+    "pyqir": "0.12.5"
+  },
+  "simulator": "QDK local sparse state-vector simulator, no added noise",
+  "target_profile": "Unrestricted",
+  "n_qubits": 3,
+  "target": "101",
+  "plot_iteration": 2,
+  "circuit_expression": "GroverSearch.RunGroverForTarget(2, [true, false, true])",
+  "circuit_generation": "QDK ClassicalEval; PNG rendered from the exported circuit.json",
+  "bit_order": "q0 q1 q2 (q0 is the leftmost / most significant displayed bit)",
+  "iterations": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "shots_per_iteration": 1000,
+  "total_shots": 5000,
+  "base_seed": 20260828,
+  "seed_policy": "qsharp.run(seed=base_seed + iterations) once per batch",
+  "confidence_interval": "95% Wilson score, separate intervals, not simultaneous",
+  "source_sha256": {
+    "qsharp.json": "9aaaa921c9e99edb471e83a35a2d2cdf0c31298e929be132ece49fd755837b53",
+    "requirements.txt": "01e7925ad9a216d7c70e53323624937e02bba6c700244a99e918c92008c0e9e1",
+    "requirements-lock.txt": "3fa728aa7836403eaf68b766d8ac2709a1a73b3d01f209f9fb6276e5c2299193",
+    "run_experiment.py": "8902f61a1afb0ed4d020e82d5478dfdd5d3f2d59e6b1f8d625fb48d7ad74f779",
+    "plot_artifacts.py": "7d1a66e25263b95d25782b5621304edd903777e1b2a42201b0d7c58cd1b8f772",
+    "src/GroverSearch.qs": "5a110709290a2b968ea1fa1ee7a1d33fe618144aa0fdc29666bfe34030ba692d",
+    "src/GroverTests.qs": "e3f297edea1997cb7b0ff6ff71a6fd1107e49d1ca8d47c879c1e94a08b3caf9f",
+    "tests/test_features.py": "6cc56efea39d80f53748daaf3d56c2da485d3d018744ea491136f13a2cb3bdce",
+    "tests/test_grover.py": "5a2f28d282823ec0dac657014ac91a089c2353497c8e582574a0b1ab5d4f048e"
+  }
+}

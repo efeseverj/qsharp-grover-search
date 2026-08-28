@@ -1,0 +1,82 @@
+Q# GROVER SEARCH — ÖNCE BUNU OKU
+==============================
+
+Proje hazır: 3 qubit, seçilebilir hedef, 0–4 iterasyon ve her biri için 1000 ölçüm.
+Varsayılan hedef |101>; 000 ile 111 arasındaki sekiz hedef de desteklenir.
+Gerçek sonuçlar results/ klasöründe; İngilizce final rapor README.md içindedir.
+Varsayılan deneyde 2 iterasyonda 948/1000 başarı (%94,8), 29 testin tamamı geçti.
+
+HEDEF SEÇMEK İÇİN
+-----------------
+Terminalden sorarak seçim:
+
+  .\.venv\Scripts\python.exe run_experiment.py --interactive
+
+000, 001, 010, 011, 100, 101, 110 veya 111 gir. Boş Enter, 101 seçer.
+Geçersiz girişte tekrar sorar. Hedefi doğrudan komutta da verebilirsin:
+
+  .\.venv\Scripts\python.exe run_experiment.py --target 010
+
+101 sonuçları results/ klasörüne, diğerleri results_010/ gibi ayrı klasörlere
+yazılır. Böylece yeni hedef seçmek mevcut teslim sonuçlarını değiştirmez.
+--target ve --interactive aynı komutta kullanılmaz.
+
+Devre ve histogram varsayılan olarak 2 iterasyonu gösterir. Değiştirmek için:
+
+  .\.venv\Scripts\python.exe run_experiment.py --target 010 --plot-iteration 4
+
+Grafik seçimi değişse de 0–4 iterasyonun beşi için ölçüm yapılır.
+
+BU HAZIR ÇALIŞMA KLASÖRÜNDE
+--------------------------
+Terminali proje kökünde aç. .venv ortamı zaten hazırsa:
+
+  .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+  .\.venv\Scripts\python.exe run_experiment.py
+
+ZIP'İ BAŞKA YERDE AÇTIĞINDA
+--------------------------
+1. ZIP'i çıkar, qsharp.json dosyasının olduğu klasörü aç.
+2. Python 3.12 kurulu olmalı. Terminalde python --version ile kontrol et.
+   python bulunamazsa ve py varsa aşağıdaki ilk komutta py -3.12 kullan.
+3. PowerShell'de çalıştır:
+
+  python -m venv .venv
+  .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
+  .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+  .\.venv\Scripts\python.exe run_experiment.py
+
+Ortamı activate etmene veya PowerShell güvenlik ayarını değiştirmene gerek yok.
+ZIP, taşınabilir olmayan .venv klasörünü içermez; yeni yerde tekrar oluşturulur.
+Yerel simülasyon için Azure hesabı veya ücretli donanım erişimi gerekmiyor.
+VS Code ve Microsoft QDK eklentisi, Q# düzenleme/debug için isteğe bağlıdır.
+
+FAZ DEĞİŞİMİNİ GÖRMEK İÇİN
+-------------------------
+  .\.venv\Scripts\python.exe run_experiment.py --debug-oracle
+
+Çıktıda yalnızca |101> genliğinin işareti değişir. Ölçüm olasılığı tek başına
+bu faz değişimini göstermez; testlerde girişim ve tüm oracle matrisi kontrol edilir.
+
+SONUÇLARI OKUMA
+--------------
+  README.md                       Final rapor, yöntem ve yorum
+  results/summary.csv             Teori/deney karşılaştırması
+  results/raw_shots.csv           5000 ölçümün tamamı
+  results/distribution_k2.csv     2 iterasyonun tüm durum sayımları
+  results/success_probability.png Grafik
+  results/outcome_histogram.png   Seçilen iterasyonun sekiz durum histogramı
+  results/grover_circuit.png      QDK'dan üretilen gerçek kapı dizisinin şeması
+  results/circuit.json            Devre görselinin kaynak QDK verisi
+  results/test_log.txt            Kaydedilmiş test çıktısı
+  results/metadata.json           Sürümler, tohumlar ve kod hash'leri
+
+Normal komut varsayılan deney dosyalarını tekrar yazar. README tablosu ve
+kayıtlı test/debug logları otomatik değişmez. Grafikler, seçilen hedefi ve
+iterasyonu gösterir; başarı yüzdesi gerçek sayımlardan hesaplanır.
+Farklı tohum denemek için ayrı çıktı kullan:
+
+  .\.venv\Scripts\python.exe run_experiment.py --seed 7 --output-dir results_seed7
+
+CSV'yi Excel'de açarken state sütununu metin olarak al; 001 gibi baştaki
+sıfırların kaybolmasını önle.

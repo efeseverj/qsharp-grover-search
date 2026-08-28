@@ -1,0 +1,34 @@
+test_all_amplitudes_for_all_targets_and_iterations (test_features.AllTargetQuantumTests.test_all_amplitudes_for_all_targets_and_iterations) ... ok
+test_oracle_matrix_for_each_target (test_features.AllTargetQuantumTests.test_oracle_matrix_for_each_target) ... ok
+test_original_101_entry_points_remain_compatible (test_features.AllTargetQuantumTests.test_original_101_entry_points_remain_compatible) ... ok
+test_qsharp_all_target_basis_and_relative_phase_checks (test_features.AllTargetQuantumTests.test_qsharp_all_target_basis_and_relative_phase_checks) ... ok
+test_qsharp_rejects_invalid_target_lengths (test_features.AllTargetQuantumTests.test_qsharp_rejects_invalid_target_lengths) ... ok
+test_circuit_header_does_not_overlap_for_short_or_long_diagrams (test_features.CircuitExportTests.test_circuit_header_does_not_overlap_for_short_or_long_diagrams) ... ok
+test_qdk_gate_export_has_no_missing_components (test_features.CircuitExportTests.test_qdk_gate_export_has_no_missing_components) ... ok
+test_renderer_rejects_unsupported_data (test_features.CircuitExportTests.test_renderer_rejects_unsupported_data) ... ok
+test_interactive_selection_end_to_end (test_features.FeatureIntegrationTests.test_interactive_selection_end_to_end) ... ok
+test_selected_targets_and_plot_iterations_export (test_features.FeatureIntegrationTests.test_selected_targets_and_plot_iterations_export) ... ok
+test_cli_rejects_invalid_or_conflicting_selection (test_features.TargetSelectionTests.test_cli_rejects_invalid_or_conflicting_selection) ... ok
+test_custom_target_output_preserves_default_results (test_features.TargetSelectionTests.test_custom_target_output_preserves_default_results) ... ok
+test_interactive_eof_has_a_clear_error (test_features.TargetSelectionTests.test_interactive_eof_has_a_clear_error) ... ok
+test_interactive_prompt_retries_and_accepts_default (test_features.TargetSelectionTests.test_interactive_prompt_retries_and_accepts_default) ... ok
+test_target_validation_and_qsharp_literals (test_features.TargetSelectionTests.test_target_validation_and_qsharp_literals) ... ok
+test_cli_rejects_invalid_shots_and_seed (test_grover.ClassicalTests.test_cli_rejects_invalid_shots_and_seed) ... ok
+test_measurement_order_and_invalid_results (test_grover.ClassicalTests.test_measurement_order_and_invalid_results) ... ok
+test_theory_matches_exact_fractions (test_grover.ClassicalTests.test_theory_matches_exact_fractions) ... ok
+test_wilson_intervals_include_boundary_estimates (test_grover.ClassicalTests.test_wilson_intervals_include_boundary_estimates) ... ok
+test_real_simulator_exports_from_another_working_directory (test_grover.ExportTests.test_real_simulator_exports_from_another_working_directory) ... ok
+test_all_amplitudes_match_theory (test_grover.QuantumTests.test_all_amplitudes_match_theory) ... ok
+test_bit_order_with_non_palindromic_basis_states (test_grover.QuantumTests.test_bit_order_with_non_palindromic_basis_states) ... ok
+test_full_diffusion_matrix (test_grover.QuantumTests.test_full_diffusion_matrix) ... ok
+test_full_oracle_matrix (test_grover.QuantumTests.test_full_oracle_matrix) ... ok
+test_invalid_qsharp_arguments (test_grover.QuantumTests.test_invalid_qsharp_arguments) ... ok
+test_qsharp_basis_preservation (test_grover.QuantumTests.test_qsharp_basis_preservation) ... ok
+test_qsharp_diffusion_on_uniform_state (test_grover.QuantumTests.test_qsharp_diffusion_on_uniform_state) ... ok
+test_qsharp_relative_phase_by_interference (test_grover.QuantumTests.test_qsharp_relative_phase_by_interference) ... ok
+test_seed_reproduces_a_batch_without_repeating_every_shot (test_grover.QuantumTests.test_seed_reproduces_a_batch_without_repeating_every_shot) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 12.959s
+
+OK

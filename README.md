@@ -9,6 +9,10 @@ target is **|101⟩**; every three-bit target from `000` through `111` is suppor
 All **29 automated tests passed**. The experiment contains 5,000 actual QDK
 simulator shots, not measurements fabricated from the theoretical formula.
 
+## Proje videosu
+
+[Sunum videosunu aç / indir (MP4, 1 dk 37 sn)](media/Groverde.mp4)
+
 ## 1. Project overview
 
 The project investigates how superposition, a phase oracle, and interference
